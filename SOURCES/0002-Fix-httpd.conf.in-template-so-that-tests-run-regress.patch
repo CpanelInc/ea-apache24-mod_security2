@@ -9,10 +9,10 @@ Subject: [PATCH 2/3] Fix httpd.conf.in template so that
  1 file changed, 10 insertions(+), 15 deletions(-)
 
 diff --git a/tests/regression/server_root/conf/httpd.conf.in b/tests/regression/server_root/conf/httpd.conf.in
-index 840d5f3..fc58190 100644
+index cea6304..c8cd319 100644
 --- a/tests/regression/server_root/conf/httpd.conf.in
 +++ b/tests/regression/server_root/conf/httpd.conf.in
-@@ -1,26 +1,21 @@
+@@ -1,29 +1,24 @@
  ### Base configuration for starting Apache httpd
  
 +<IfModule !mpm_prefork_module.c>
@@ -25,6 +25,9 @@ index 840d5f3..fc58190 100644
  LoadModule proxy_module @APXS_LIBEXECDIR@/mod_proxy.so
  LoadModule proxy_http_module @APXS_LIBEXECDIR@/mod_proxy_http.so
  LoadModule unique_id_module @APXS_LIBEXECDIR@/mod_unique_id.so
+ <IfModule !log_config_module>
+     LoadModule log_config_module @APXS_LIBEXECDIR@/mod_log_config.so
+ </IfModule>
 +LoadModule unixd_module @APXS_LIBEXECDIR@/mod_unixd.so
  # TODO: Need to have these configurable
  LoadModule security2_module @MSC_BASE_DIR@/apache2/.libs/mod_security2.so
