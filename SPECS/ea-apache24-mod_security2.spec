@@ -264,7 +264,7 @@ echo -n %{version} > $RPM_BUILD_ROOT/etc/cpanel/ea4/modsecurity.version
 
 %changelog
 * Tue Dec 22 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 2.9.17-1
-- EA-13717: Update ea-apache24-mod_security2 from v2.9.16 to v2.9.17
+- EA-13717: Update ea-apache24-mod_security2 from v2.9.16 to v2.9.17 (GHSA-2c7f-4p3h-5444, GHSA-2x73-pmqm-jpgv, GHSA-5cpf-29xh-23wq, GHSA-64p4-v677-843q, GHSA-6vc5-6jv2-23c5, GHSA-6wxm-vhjj-458r, GHSA-7wg3-v37m-47p2, GHSA-872r-g866-gv4x, GHSA-96jg-6hw7-88gr, GHSA-c443-868w-r7xf, GHSA-f2wv-xwh6-49f2, GHSA-gcgf-7qg8-hwjx, GHSA-m9rq-hfm2-6m49, GHSA-p5fg-5854-5gfr, GHSA-q9c9-2475-2qhx, GHSA-rhcj-369w-cjx7, GHSA-2292-qq94-gv8r, GHSA-28fm-c3cp-5cjf, GHSA-3f8r-632r-7f7r, GHSA-44j9-r678-m47c, GHSA-4678-fgqf-c58f, GHSA-4mh4-w2xj-wwww, GHSA-5xf6-vj93-f8mr, GHSA-6g2j-2436-v8x8, GHSA-6xv7-6fhc-jqxq, GHSA-7fm7-grqq-f9x2, GHSA-7q3j-r64m-8gqp, GHSA-7r28-pqff-qxvx, GHSA-82g5-vc3j-xfr5, GHSA-8rq3-g9vg-2xpf, GHSA-925v-h679-9fj7, GHSA-9cv2-877h-9hmm, GHSA-9mcv-6mfg-5rh7, GHSA-9rc3-6x6f-c8qw, GHSA-fh6q-524m-g494, GHSA-g2cc-j69w-g935, GHSA-g6w5-g5v7-94m5, GHSA-g946-5f24-9jg5, GHSA-h65g-m8gh-93gx, GHSA-hjm5-7qww-m57w, GHSA-m5gx-rm2g-vhx4, GHSA-mm72-hhwm-8428, GHSA-q89h-47fr-hq24, GHSA-qgf7-g997-9888, GHSA-qgrh-jpmm-4gjv, GHSA-r2fc-q8vq-3p5r, GHSA-rc8j-45h6-f49q, GHSA-rgrg-m6jp-jjcg, GHSA-v36c-6mp3-f3p9, GHSA-vf79-45vc-rm83, GHSA-vfrh-2w66-6rp2, GHSA-wmv5-gp2j-p998, GHSA-wwwj-74pc-mqg6, GHSA-x7fw-2fmw-2rgh, GHSA-xxww-r6jm-qh9p, GHSA-8xhq-p394-q6fp, GHSA-xwvh-5rj8-3772)
 
 * Mon Dec 14 2026 Cory McIntire <cory.mcintire@webpros.com> - 2.9.16-1
 - EA-13703: Update ea-apache24-mod_security2 from v2.9.15 to v2.9.16
